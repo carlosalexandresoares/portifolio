@@ -23,8 +23,8 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261028" />
-    <script src="js/main.js?v=20261028" defer></script>
+    <link rel="stylesheet" href="css/styles.css?v=20261217" />
+    <script src="js/main.js?v=20261217" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -143,14 +143,15 @@
               ponta a ponta.
             </p>
             <p>
-              Meu caminho passa por projetos de comunidade em tempo real,
-              sistemas de gestão e ferramentas que simplificam tarefas do dia a
-              dia. Trago para cada projeto colaboração, proatividade e
-              disposição para aprender.
+              Construo aplicações completas: chats em tempo real (um deles usado
+              no dia a dia de uma empresa), sistemas de gestão, apps que
+              funcionam offline e ferramentas que eliminam trabalho manual.
+              Cuido do projeto inteiro, da modelagem do banco à interface e ao
+              deploy.
             </p>
             <div class="about-tags">
-              <span>Desenvolvimento web</span><span>Resolução de problemas</span
-              ><span>Aprendizado contínuo</span>
+              <span>Full stack</span><span>Tempo real</span
+              ><span>Produtos em uso</span><span>Aprendizado contínuo</span>
             </div>
           </div>
         </div>
@@ -168,7 +169,7 @@
                 Minha <span>stack.</span>
               </h2>
             </div>
-            <p>Tecnologias que uso em estudos e projetos publicados.</p>
+            <p>O que uso nos projetos abaixo, do banco de dados ao deploy.</p>
           </div>
           <div class="stack-grid">
             <div class="stack-card">
@@ -177,8 +178,9 @@
               <h3>Front-end</h3>
               <p>Construindo experiências responsivas, claras e interativas.</p>
               <div class="tech-list">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span
-                ><span>React</span><span>TypeScript</span>
+                <span>TypeScript</span><span>JavaScript</span><span>React</span
+                ><span>Next.js</span><span>Tailwind</span><span>HTML/CSS</span
+                ><span>PWA</span>
               </div>
             </div>
             <div class="stack-card">
@@ -191,7 +193,7 @@
               </p>
               <div class="tech-list">
                 <span>Node.js</span><span>Express</span><span>Socket.IO</span
-                ><span>C#</span><span>.NET</span>
+                ><span>JWT</span><span>C#</span><span>.NET</span>
               </div>
             </div>
             <div class="stack-card">
@@ -199,11 +201,11 @@
               <span class="stack-number">03 / DADOS & FLUXO</span>
               <h3>Dados e ferramentas</h3>
               <p>
-                Persistência, versionamento e organização do desenvolvimento.
+                Bancos de dados, testes automatizados, versionamento e deploy.
               </p>
               <div class="tech-list">
-                <span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span
-                ><span>Git</span><span>GitHub</span>
+                <span>PostgreSQL</span><span>Prisma</span><span>SQL Server</span
+                ><span>Vitest</span><span>Git</span><span>Render</span>
               </div>
             </div>
           </div>
@@ -218,7 +220,7 @@
           <div class="section-heading projects-heading">
             <div>
               <p class="section-kicker">
-                <span>03</span> / TRABALHOS SELECIONADOS
+                <span>03</span> / TRABALHOS SELECIONADOS · 5 PROJETOS
               </p>
               <h2 class="section-title" id="projetos-title">
                 Projetos em <span>destaque.</span>
@@ -233,9 +235,10 @@
             >
           </div>
           <div class="projects-grid">
-            <article class="project-card">
+            <article class="project-card project-featured">
               <div
                 class="project-art purpverse-art"
+                role="img"
                 aria-label="Representação visual do projeto Purpverse"
               >
                 <div class="mock-window">
@@ -264,30 +267,197 @@
               </div>
               <div class="project-info">
                 <div class="project-topline">
-                  <span>01 / PLATAFORMA SOCIAL</span><span>2026</span>
+                  <span>01 / PLATAFORMA SOCIAL · DESTAQUE</span><span>2026</span>
                 </div>
-                <h3>Purpverse <span aria-hidden="true">↗</span></h3>
+                <h3>Purpverse</h3>
                 <p>
-                  Comunidade web com salas de conversa em tempo real, perfis
-                  sociais, feed e sessões compartilhadas de vídeo sincronizado.
+                  Plataforma de comunidades com chat em tempo real, feed social,
+                  mensagens privadas e sessões de vídeo do YouTube sincronizadas
+                  entre os participantes. Interface web, API e WebSocket num só
+                  servidor Node.js, com versões para Windows, Android e iOS.
                 </p>
+                <ul class="project-highlights">
+                  <li>Salas com presença online, áudio, reações e enquetes ao vivo</li>
+                  <li>Reprodução de vídeo sincronizada com controles do anfitrião</li>
+                  <li>XP, níveis, ranking, notificações e Web Push</li>
+                </ul>
                 <div class="project-tech">
                   <span>JavaScript</span><span>Node.js</span
-                  ><span>Socket.IO</span><span>PostgreSQL</span>
+                  ><span>Socket.IO</span><span>PostgreSQL</span><span>JWT</span>
                 </div>
                 <a
                   class="project-link"
-                  href="https://github.com/carlosalexandresoares/chat-amino-2"
+                  href="https://github.com/carlosalexandresoares/purp"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Ver Purpverse no GitHub"
-                  >Ver projeto <span aria-hidden="true">↗</span></a
+                  aria-label="Ver o código do Purpverse no GitHub"
+                  >Ver código <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <div
+                class="project-art ruvolo-art"
+                role="img"
+                aria-label="Representação visual do chat corporativo Ruvolo"
+              >
+                <div class="phone">
+                  <div class="phone-head">
+                    <em>RV</em
+                    ><span>Equipe comercial<small>digitando…</small></span>
+                  </div>
+                  <div class="bubble in">Bom dia! O pedido saiu?</div>
+                  <div class="bubble out">Saiu agora <b>✓✓</b></div>
+                  <div class="bubble in file">▤ relatorio.pdf</div>
+                  <div class="phone-input">Mensagem <span>●</span></div>
+                </div>
+                <span class="art-label">CORPORATE CHAT / IN USE</span>
+              </div>
+              <div class="project-info">
+                <div class="project-topline">
+                  <span>02 / CHAT CORPORATIVO</span><span>2026</span>
+                </div>
+                <h3>Ruvolo · Conexão Interna</h3>
+                <p>
+                  Chat interno para os colaboradores de uma empresa trocarem
+                  mensagens, arquivos e áudios em tempo real, com painel de
+                  administração e app Android.
+                </p>
+                <ul class="project-highlights">
+                  <li>Confirmação de entrega e leitura, “digitando…” e presença</li>
+                  <li>Grupos, arquivos protegidos, mensagens de voz e ramais</li>
+                  <li>Contas criadas e gerenciadas pelo administrador</li>
+                </ul>
+                <div class="project-tech">
+                  <span>Node.js</span><span>WebSocket</span><span>PostgreSQL</span
+                  ><span>Android</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/carlosalexandresoares/Chat-Ruvolo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Ver o código do Ruvolo no GitHub"
+                  >Ver código <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <div
+                class="project-art academia-art"
+                role="img"
+                aria-label="Representação visual do app de treino Academia"
+              >
+                <div class="workout">
+                  <div class="workout-top">
+                    <span>TREINO A · PEITO</span><b>01:30</b>
+                  </div>
+                  <div class="workout-row">
+                    <span>Supino reto</span><em>4×10 · 62,5 kg</em
+                    ><i class="up">▲</i>
+                  </div>
+                  <div class="workout-row">
+                    <span>Crucifixo</span><em>3×12 · 16 kg</em><i>✓</i>
+                  </div>
+                  <div class="workout-bars">
+                    <span style="height: 35%"></span
+                    ><span style="height: 48%"></span
+                    ><span style="height: 44%"></span
+                    ><span style="height: 60%"></span
+                    ><span style="height: 72%"></span
+                    ><span style="height: 86%"></span>
+                  </div>
+                </div>
+                <span class="art-label">OFFLINE FIRST / TYPESCRIPT</span>
+              </div>
+              <div class="project-info">
+                <div class="project-topline">
+                  <span>03 / APP DE TREINO</span><span>2026</span>
+                </div>
+                <h3>Academia</h3>
+                <p>
+                  App de treino com fichas, cronômetro, progressão automática de
+                  carga e gráficos de evolução. As funções “inteligentes” são
+                  feitas só com regras, sem IA.
+                </p>
+                <ul class="project-highlights">
+                  <li>Monorepo com a lógica num pacote TypeScript testado</li>
+                  <li>Funciona offline e sincroniza quando a conexão volta</li>
+                  <li>Gerador de treino, periodização e relatório semanal</li>
+                </ul>
+                <div class="project-tech">
+                  <span>TypeScript</span><span>React</span><span>Express</span
+                  ><span>PostgreSQL</span><span>Vitest</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/carlosalexandresoares/academia-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Ver o código do Academia no GitHub"
+                  >Ver código <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <div
+                class="project-art gym-art"
+                role="img"
+                aria-label="Representação visual do sistema GymControl"
+              >
+                <div class="dash">
+                  <div class="dash-head">
+                    <span>GYMCONTROL</span><small>EVOLUÇÃO · ALUNO</small>
+                  </div>
+                  <div class="dash-kpis">
+                    <span><b>−4,2</b>kg</span><span><b>18%</b>gordura</span
+                    ><span><b>−6</b>cm cintura</span>
+                  </div>
+                  <svg
+                    viewBox="0 0 200 60"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <polyline
+                      points="0,10 33,16 66,21 100,29 133,36 166,43 200,50"
+                    />
+                  </svg>
+                </div>
+                <span class="art-label">NEXT.JS / DASHBOARD</span>
+              </div>
+              <div class="project-info">
+                <div class="project-topline">
+                  <span>04 / SISTEMA DE GESTÃO</span><span>2026</span>
+                </div>
+                <h3>GymControl v2</h3>
+                <p>
+                  Sistema para personal trainers e academias acompanharem alunos
+                  e medidas corporais. Reescrita completa da versão original em
+                  ASP.NET Web Forms.
+                </p>
+                <ul class="project-highlights">
+                  <li>Avaliações ilimitadas com gráfico de evolução por medida</li>
+                  <li>Comparativo inicial × atual, IMC e relatório em PDF</li>
+                  <li>Painel com alunos que precisam de reavaliação</li>
+                </ul>
+                <div class="project-tech">
+                  <span>Next.js</span><span>TypeScript</span><span>Prisma</span
+                  ><span>Tailwind</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/carlosalexandresoares/GymControl-v2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Ver o código do GymControl v2 no GitHub"
+                  >Ver código <span aria-hidden="true">↗</span></a
                 >
               </div>
             </article>
             <article class="project-card">
               <div
                 class="project-art folha-art"
+                role="img"
                 aria-label="Representação visual do projeto Folha"
               >
                 <div class="folha-document">
@@ -312,14 +482,18 @@
               </div>
               <div class="project-info">
                 <div class="project-topline">
-                  <span>02 / FERRAMENTA DE PRODUTIVIDADE</span><span>2026</span>
+                  <span>05 / AUTOMAÇÃO</span><span>2026</span>
                 </div>
-                <h3>Folha <span aria-hidden="true">↗</span></h3>
+                <h3>Folha</h3>
                 <p>
-                  Aplicação local para importar PDFs de NFS-e, extrair e revisar
-                  informações antes de exportar XML, com fluxo de aprovação e
-                  histórico.
+                  Ferramenta local que importa PDFs de notas fiscais de serviço,
+                  extrai os dados e exporta XML, eliminando a digitação manual.
                 </p>
+                <ul class="project-highlights">
+                  <li>Documento lado a lado com os dados extraídos para revisão</li>
+                  <li>Aprovação antes de exportar e detecção de duplicados</li>
+                  <li>Exportação em lote e histórico de alterações</li>
+                </ul>
                 <div class="project-tech">
                   <span>JavaScript</span><span>Node.js</span><span>PDF</span
                   ><span>XML</span>
@@ -329,77 +503,9 @@
                   href="https://github.com/carlosalexandresoares/conversor-pdf-xml"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Ver Folha no GitHub"
-                  >Ver projeto <span aria-hidden="true">↗</span></a
+                  aria-label="Ver o código do Folha no GitHub"
+                  >Ver código <span aria-hidden="true">↗</span></a
                 >
-              </div>
-            </article>
-            <article class="project-card">
-              <div class="project-image">
-                <img
-                  src="img/Captura de tela 2024-12-05 174900.png"
-                  alt="Tela de login do sistema GymControl"
-                  loading="lazy"
-                />
-              </div>
-              <div class="project-info">
-                <div class="project-topline">
-                  <span>03 / SISTEMA DE GESTÃO</span>
-                </div>
-                <h3>GymControl <span aria-hidden="true">↗</span></h3>
-                <p>
-                  Sistema para gestão de alunos e acompanhamento de medidas
-                  corporais em academias.
-                </p>
-                <div class="project-tech">
-                  <span>C#</span><span>JavaScript</span><span>SQL Server</span>
-                </div>
-                <a
-                  class="project-link"
-                  href="https://github.com/carlosalexandresoares/GymControl"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Ver GymControl no GitHub"
-                  >Ver projeto <span aria-hidden="true">↗</span></a
-                >
-              </div>
-            </article>
-            <article class="project-card">
-              <div class="project-image">
-                <img
-                  src="img/Captura de tela 2025-03-24 202733.png"
-                  alt="Formulário do sistema de cadastro de usuários"
-                  loading="lazy"
-                />
-              </div>
-              <div class="project-info">
-                <div class="project-topline">
-                  <span>04 / APLICAÇÃO WEB</span>
-                </div>
-                <h3>Cadastro de Usuários <span aria-hidden="true">↗</span></h3>
-                <p>
-                  CRUD de usuários com interface web e persistência de dados no
-                  armazenamento local do navegador.
-                </p>
-                <div class="project-tech">
-                  <span>HTML</span><span>CSS</span><span>JavaScript</span
-                  ><span>localStorage</span>
-                </div>
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://carlosalexandresoares.github.io/Sistema-de-Cadastro-de-Usuarios-CRUD/cadastro/cadastro.html"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Abrir demo <span aria-hidden="true">↗</span></a
-                  ><a
-                    class="project-link secondary-link"
-                    href="https://github.com/carlosalexandresoares/Sistema-de-Cadastro-de-Usuarios-CRUD"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Código <span aria-hidden="true">↗</span></a
-                  >
-                </div>
               </div>
             </article>
           </div>
